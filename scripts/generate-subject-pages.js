@@ -598,6 +598,7 @@ const APPS = [
     name: "MathTop",
     subtitle: "小初数学 · 知识点题组",
     appId: "6815153534",
+    storePath: "id6815153534",
     storeRegion: "us",
     nonCnStore: true,
     bundleId: "com.mathtop.app",
@@ -826,7 +827,8 @@ function escapeAttr(value) {
 }
 
 function appStoreUrl(app) {
-  return app.appId ? `https://apps.apple.com/${app.storeRegion || "cn"}/app/${app.appId}` : "";
+  const idPath = app.storePath || app.appId;
+  return app.appId ? `https://apps.apple.com/${app.storeRegion || "cn"}/app/${idPath}` : "";
 }
 
 const NON_CN_STORE_NOTE = "暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。";
@@ -865,7 +867,7 @@ function renderJsonLd(app) {
   };
 
   if (app.appId) {
-    softwareApp.offers = { "@type": "Offer", "url": `https://apps.apple.com/${app.storeRegion || "cn"}/app/${app.appId}` };
+    softwareApp.offers = { "@type": "Offer", "url": appStoreUrl(app) };
   }
 
   const faqPage = {

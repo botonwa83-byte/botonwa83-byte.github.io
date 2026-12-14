@@ -2,7 +2,7 @@
 
 这是一个可直接发布到 GitHub Pages 的静态个人网站，用于展示多条独立产品线：
 
-- 教育 App 产品矩阵：首页 `index.html`
+- App 产品矩阵（教育 / 工具）：首页 `index.html`
 - 健康 App 产品线：`kingfit.html`
 - AI Music / 石头叔叔作品线：音乐页 `ai-music.html`
 - 各学科广告落地页：`wordpulse.html`、`mathapex.html`、`physapex.html` 等独立页面
@@ -20,6 +20,11 @@
 - HistApex
 - GeogApex
 - EngApex
+- 极速英语 SpeedTalk
+
+工具 App 包括：
+
+- Hearth 留声机
 
 健康 App 包括：
 
@@ -27,7 +32,7 @@
 
 ## 学科广告页
 
-每个教育产品都有一个独立广告页，页面结构参考 PhysApex 的 Convertly 落地页：首屏卖点、产品预览、数据概览、方法卡片、双解 / 双路径对照、章节覆盖、训练流程、下载 CTA（PhysApex、MathTop、PolApex 含非大陆区 Apple ID 提示）。
+每个教育产品都有一个独立广告页，页面结构参考 PhysApex 的 Convertly 落地页：首屏卖点、产品预览、数据概览、方法卡片、双解 / 双路径对照、章节覆盖、训练流程、下载 CTA（PhysApex、MathTop、PolApex、极速英语 SpeedTalk、Hearth 留声机含非大陆区 Apple ID 提示）。
 
 广告页由统一脚本生成：
 
@@ -108,7 +113,7 @@ node scripts/update-ai-music.js
 
 ## 本地图片资源
 
-教育产品线图标已经放在 `assets/` 根目录，首页全部使用本地图片：
+产品图标已经放在 `assets/` 根目录，首页全部使用本地图片：
 
 - `assets/wordpulse.png`
 - `assets/mathapex.png`
@@ -120,6 +125,8 @@ node scripts/update-ai-music.js
 - `assets/histapex.png`
 - `assets/geogapex.png`
 - `assets/kingfit.png`
+- `assets/speedtalk.jpg`
+- `assets/hearth.jpg`
 
 AI Music 专辑封面放在 `assets/ai-music/covers/`。发布网站时需要连同 `assets/` 目录一起提交和部署。
 
