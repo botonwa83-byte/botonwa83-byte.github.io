@@ -113,10 +113,12 @@ const APPS = [
     ]
   },
   {
-    id: "physicsapex",
-    name: "PhysicsApex",
+    id: "physapex",
+    name: "PhysApex",
     subtitle: "初高中物理",
     appId: "6779031451",
+    storeRegion: "us",
+    nonCnStore: true,
     icon: "assets/physapex.png",
     theme: { brand: "#4338ca", brandDark: "#1e1b4b", brandRgb: "67, 56, 202", accent: "#06b6d4", accentRgb: "6, 182, 212", warm: "#f59e0b", warmRgb: "245, 158, 11" },
     title: "降维秒杀高考物理压轴题。",
@@ -149,7 +151,7 @@ const APPS = [
     ],
     duel: {
       title: "常规解打底，降维解提速",
-      lead: "PhysicsApex 保留完整推导，不牺牲严谨；同时把真正提分的识局动作放大。",
+      lead: "PhysApex 保留完整推导，不牺牲严谨；同时把真正提分的识局动作放大。",
       normalTitle: "常规解法",
       normalValue: "1 分 48 秒",
       normalText: "逐段受力、列式、代入，能得到答案，但速度和稳定性受细节影响。",
@@ -330,8 +332,8 @@ const APPS = [
     subtitle: "初高中道法 / 思想政治",
     appId: "6783150236",
     storeRegion: "us",
+    nonCnStore: true,
     icon: "assets/polapex.png",
-    status: "plan",
     theme: { brand: "#be123c", brandDark: "#881337", brandRgb: "190, 18, 60", accent: "#f97316", accentRgb: "249, 115, 22", warm: "#22c55e", warmRgb: "34, 197, 94" },
     title: "把政治从背了就忘，变成可检索、可迁移、可输出。",
     description: "围绕高权重记忆、主体职责、材料切片、答案工厂和选择题排雷。",
@@ -342,7 +344,7 @@ const APPS = [
       ["5 类", "国家、社会、公民、企业、青年等主体角度"],
       ["1 套", "材料切片到答案输出的结构化流程"],
       ["高频", "核心概念、时政表达和易混选项集中复盘"],
-      ["准备中", "上架准备中，先提供产品介绍页"]
+      ["非大陆区", "请使用非大陆区 Apple ID 下载"]
     ],
     preview: {
       label: "答案工厂",
@@ -595,7 +597,9 @@ const APPS = [
     id: "mathtop",
     name: "MathTop",
     subtitle: "小初数学 · 知识点题组",
-    review: true,
+    appId: "6815153534",
+    storeRegion: "us",
+    nonCnStore: true,
     bundleId: "com.mathtop.app",
     icon: "assets/mathtop.png",
     theme: { brand: "#ea580c", brandDark: "#7c2d12", brandRgb: "234, 88, 12", accent: "#0ea5e9", accentRgb: "14, 165, 233", warm: "#f59e0b", warmRgb: "245, 158, 11" },
@@ -719,12 +723,12 @@ const SEO_META = {
       ["MathApex 收费吗？", "请以 App Store 页面显示的最新价格和内购信息为准。"]
     ]
   },
-  physicsapex: {
-    description: "PhysicsApex 是一款初高中物理 App，用互动模拟沙盘、考点地图和错因诊断，把守恒、对称与等效等抽象概念变成可观察的现象。",
+  physapex: {
+    description: "PhysApex 是一款初高中物理 App，用互动模拟沙盘、考点地图和错因诊断，把守恒、对称与等效等抽象概念变成可观察的现象。",
     faq: [
-      ["PhysicsApex 适合哪个学段？", "PhysicsApex 覆盖初高中物理，尤其针对高考压轴题的降维解法做了专门设计。"],
-      ["PhysicsApex 需要联网吗？", "核心刷题与讲解内容支持离线使用，具体以 App 内说明为准。"],
-      ["PhysicsApex 收费吗？", "请以 App Store 页面显示的最新价格和内购信息为准。"]
+      ["PhysApex 适合哪个学段？", "PhysApex 覆盖初高中物理，尤其针对高考压轴题的降维解法做了专门设计。"],
+      ["PhysApex 需要联网吗？", "核心刷题与讲解内容支持离线使用，具体以 App 内说明为准。"],
+      ["PhysApex 收费吗？", "请以 App Store 页面显示的最新价格和内购信息为准。"]
     ]
   },
   chemapex: {
@@ -796,7 +800,7 @@ const SEO_META = {
     faq: [
       ["MathTop 适合哪个学段？", "MathTop 覆盖小学高年级到初中数学，按 88 个知识点组织训练。"],
       ["MathTop 的错题变身器是什么？", "错题会自动进入变身器，通过重做加变式再练，直到真正掌握。"],
-      ["MathTop 收费吗？", "每个知识点前 3 题免费试练，完整版 ¥22 一次性买断，无订阅无续费。"]
+      ["MathTop 收费吗？", "请以 App Store 页面显示的最新价格为准。"]
     ]
   },
   engtop: {
@@ -823,6 +827,14 @@ function escapeAttr(value) {
 
 function appStoreUrl(app) {
   return app.appId ? `https://apps.apple.com/${app.storeRegion || "cn"}/app/${app.appId}` : "";
+}
+
+const NON_CN_STORE_NOTE = "暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。";
+
+function storeNoteHtml(app) {
+  return app.nonCnStore
+    ? `<p class="store-note">${escapeHtml(app.name)} ${NON_CN_STORE_NOTE}</p>\n          `
+    : "";
 }
 
 function subjectUrl(app) {
@@ -951,7 +963,7 @@ function renderSubjectPage(app) {
             ${renderStoreButton(app)}
             <a class="button secondary" href="#method">查看训练方法</a>
           </div>
-          <div class="badge-row" aria-label="核心卖点">
+          ${storeNoteHtml(app)}<div class="badge-row" aria-label="核心卖点">
             ${app.badges.map((badge) => `<span class="badge">${escapeHtml(badge)}</span>`).join("")}
           </div>
         </div>
@@ -1077,7 +1089,7 @@ function renderSubjectPage(app) {
         <div class="cta-band">
           <div>
             <h2>${app.appId ? "打开 App Store，开始训练" : app.review ? "即将上线" : "产品上架准备中"}</h2>
-            <p>${app.appId ? `${app.name} 已配置中国区 App Store 下载入口。` : app.review ? `${app.name} 已提交 App Store 审核，公开下载页放出后立即更新。` : `${app.name} 已纳入 King Top 教育产品矩阵，上架后会补充公开下载入口。`}</p>
+            <p>${app.appId ? (app.nonCnStore ? `${app.name} ${NON_CN_STORE_NOTE}` : `${app.name} 已配置中国区 App Store 下载入口。`) : app.review ? `${app.name} 已提交 App Store 审核，公开下载页放出后立即更新。` : `${app.name} 已纳入 King Top 教育产品矩阵，上架后会补充公开下载入口。`}</p>
           </div>
           ${renderStoreButton(app, "button secondary")}
         </div>

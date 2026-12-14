@@ -9,7 +9,7 @@
 
 - [WordPulse](https://botonwa83-byte.github.io/wordpulse.html): 初高中英语词汇，围绕词根词缀、词源故事、纯离线学习
 - [MathApex](https://botonwa83-byte.github.io/mathapex.html): 初高中数学，常规解法与降维秒杀双解对照，覆盖压轴题
-- [PhysicsApex](https://botonwa83-byte.github.io/physicsapex.html): 初高中物理，互动模拟沙盘、考点地图、错因诊断
+- [PhysApex](https://botonwa83-byte.github.io/physapex.html): 初高中物理，互动模拟沙盘、考点地图、错因诊断
 - [ChemApex](https://botonwa83-byte.github.io/chemapex.html): 初高中化学，元素星图、方程式剧本库、守恒战例
 - [BioApex](https://botonwa83-byte.github.io/bioapex.html): 初高中生物，过程剧场、考点图谱、遗传神探
 - [ChinApex](https://botonwa83-byte.github.io/chinapex.html): 初高中语文，采分点训练、文言解码、作文工坊
@@ -21,7 +21,7 @@
 ## Top 系列（语数外）
 
 - [ChinTop](https://botonwa83-byte.github.io/chintop.html): 小初语文，现代文、文言、诗词、作文、综合五大专题，逐题解析 + 错因定位 + 能力地图，已上线 App Store
-- [MathTop](https://botonwa83-byte.github.io/mathtop.html): 小初数学，88 个知识点各 10 道固定题组、错题变身器、能力地图，审核中
+- [MathTop](https://botonwa83-byte.github.io/mathtop.html): 小初数学，88 个知识点各 10 道固定题组、错题变身器、能力地图，已上线 App Store（非大陆区）
 - [EngTop](https://botonwa83-byte.github.io/engtop.html): 初高中英语，主线七关、提分雷达、错因诊断、两个写作工坊，已上线 App Store
 
 ## 健康产品
@@ -33,3 +33,5 @@
 
 - [推广方案](https://botonwa83-byte.github.io/promotion.html)
 - [AI Music 作品线](https://botonwa83-byte.github.io/ai-music.html)
+
+注：PhysApex、MathTop、PolApex 暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。

@@ -5,7 +5,7 @@
 - 教育 App 产品矩阵：首页 `index.html`
 - 健康 App 产品线：`kingfit.html`
 - AI Music / 石头叔叔作品线：音乐页 `ai-music.html`
-- 各学科广告落地页：`wordpulse.html`、`mathapex.html`、`physicsapex.html` 等独立页面
+- 各学科广告落地页：`wordpulse.html`、`mathapex.html`、`physapex.html` 等独立页面
 - 推广方案动画页：`promotion.html`
 
 教育 App 包括：
@@ -27,7 +27,7 @@
 
 ## 学科广告页
 
-每个教育产品都有一个独立广告页，页面结构参考 PhysicsApex 的 Convertly 落地页：首屏卖点、产品预览、数据概览、方法卡片、双解 / 双路径对照、章节覆盖、训练流程、下载或上架提醒 CTA。
+每个教育产品都有一个独立广告页，页面结构参考 PhysApex 的 Convertly 落地页：首屏卖点、产品预览、数据概览、方法卡片、双解 / 双路径对照、章节覆盖、训练流程、下载 CTA（PhysApex、MathTop、PolApex 含非大陆区 Apple ID 提示）。
 
 广告页由统一脚本生成：
 
@@ -40,7 +40,7 @@ node scripts/generate-subject-pages.js
 ```text
 wordpulse.html
 mathapex.html
-physicsapex.html
+physapex.html
 chemapex.html
 bioapex.html
 chinapex.html

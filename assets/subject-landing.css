@@ -214,6 +214,17 @@ h1 {
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
+.store-note {
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  background: rgba(var(--accent-rgb), .10);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
