@@ -702,6 +702,122 @@ const APPS = [
       ["诊断错因", "每关即时诊断，把错误归到四类根因。"],
       ["工坊升格", "在写作工坊用句式弹药库与写作教练升格作文。"]
     ]
+  },
+  {
+    id: "speedtalk",
+    name: "极速英语",
+    subtitle: "SpeedTalk · 英语口语跟读",
+    appId: "6835702180",
+    storePath: "id6835702180",
+    storeRegion: "us",
+    nonCnStore: true,
+    icon: "assets/speedtalk.jpg",
+    theme: { brand: "#0284c7", brandDark: "#0c4a6e", brandRgb: "2, 132, 199", accent: "#22c55e", accentRgb: "34, 197, 94", warm: "#f59e0b", warmRgb: "245, 158, 11" },
+    title: "每天 5 句，把“敢开口”练成肌肉记忆。",
+    description: "8 大高频场景、4000+ 句地道表达，配跟读评分、AI 点评与对练、间隔复习；录音只在本机，评分后立即删除。",
+    heroTag: "成人英语口语 · 每天 5 句",
+    heroLead: "不教语法，只练能立刻用出去的地道句子。选一个场景，听示范、跟着读、拿发音评分，说错由 AI 逐句纠正。",
+    badges: ["8 大场景", "4000+ 句", "跟读评分", "AI 对练", "本机录音"],
+    metrics: [
+      ["5 句", "每天 3 分钟的小任务"],
+      ["8 大", "生活到职场的高频场景"],
+      ["4000+", "地道表达句子库"],
+      ["0 上传", "录音评分后立即删除"]
+    ],
+    preview: {
+      label: "今日跟读任务",
+      main: "生活场景 · 5 句",
+      normalLabel: "硬背句子",
+      normalValue: "开不了口",
+      smartLabel: "跟读评分",
+      smartValue: "逐词纠正",
+      weapons: ["生活", "出行", "餐饮", "职场", "社交"]
+    },
+    methods: [
+      ["句", "8 大场景", "生活、出行、餐饮、职场、校园、社交、应急与地道表达。"],
+      ["读", "跟读评分", "逐词比对转写和示范，开口就知道差在哪。"],
+      ["纠", "AI 点评与对练", "用你自己的 AI 服务商练情景对话、纠发音。"],
+      ["复", "间隔复习", "按记忆曲线把说错的句子重新推回训练。"],
+      ["速", "速览模式", "时间紧时快速过一遍今天的地道表达。"],
+      ["隐", "本机优先", "录音只在本机，评分后立即删除，学习记录不离开设备。"]
+    ],
+    duel: {
+      title: "不背语法，直接把句子说出口",
+      lead: "SpeedTalk 把“敢开口”拆成每天 5 句：听示范、跟读、评分、纠错，再按记忆曲线回炉。",
+      normalTitle: "传统背单词",
+      normalValue: "会读不会说",
+      normalText: "背过很多词和语法，真到开口时仍然找不到地道句子。",
+      smartTitle: "5 句跟读",
+      smartValue: "3 分钟",
+      smartText: "选场景、听示范、跟着读，逐词评分把错误直接指出来。"
+    },
+    chapters: ["生活", "出行", "餐饮", "职场", "校园", "社交", "应急", "地道表达"],
+    workflow: [
+      ["选场景", "从 8 大高频场景挑一个今天要练的主题。"],
+      ["听示范", "先听地道表达，再跟读一遍。"],
+      ["拿评分", "逐词比对，定位发音和节奏问题。"],
+      ["进复习", "说错的句子按记忆曲线回到队列。"]
+    ]
+  },
+  {
+    id: "hearth",
+    name: "Hearth 留声机",
+    subtitle: "Apple Watch 录音整理",
+    appId: "6824407344",
+    storePath: "id6824407344",
+    storeRegion: "us",
+    nonCnStore: true,
+    applicationCategory: "UtilitiesApplication",
+    storeButtonLabel: "购买下载",
+    ctaTitle: "打开 App Store，开始整理",
+    methodLabel: "查看核心能力",
+    icon: "assets/hearth.jpg",
+    theme: { brand: "#7c3aed", brandDark: "#3b0764", brandRgb: "124, 58, 237", accent: "#f97316", accentRgb: "249, 115, 22", warm: "#14b8a6", warmRgb: "20, 184, 166" },
+    title: "你说过的话，值得被写成一段文字。",
+    description: "Apple Watch 抬手就录，本机转写、离线检索，结合心率、HRV、睡眠与步数形成时间线，把一天整理成可读的文字。",
+    heroTag: "Apple Watch 生活记录 · 本机整理",
+    heroLead: "Hearth 不是帮你找回原话，而是把说过的话写成一段拿得出手的文字。录音、转写和检索都在本机完成，记录只属于你。",
+    badges: ["Apple Watch", "本机转写", "时间线日记", "说做对照", "无账号"],
+    metrics: [
+      ["4 类", "录音、转写、健康与时间线"],
+      ["1 条", "所有记录挂在同一时间轴"],
+      ["0 账号", "无服务器、无广告统计"],
+      ["本机", "转写与检索以设备为主"]
+    ],
+    preview: {
+      label: "那一刻回放",
+      main: "录音片段 + 心率 / HRV",
+      normalLabel: "翻找录音",
+      normalValue: "难还原",
+      smartLabel: "写成文字",
+      smartValue: "第一人称日记",
+      weapons: ["抬手就录", "本机转写", "离线检索", "身体周记"]
+    },
+    methods: [
+      ["录", "抬手就录", "Apple Watch 熄屏持续录音，静音段落不占存储。"],
+      ["转", "本机转写", "语音识别在本机完成，录音与转写文本不上传。"],
+      ["线", "多维时间线", "心率、HRV、睡眠、步数与录音片段按时间对齐。"],
+      ["写", "今日日记", "把一天的记录整理成第一人称文字。"],
+      ["对", "说做对照", "早上说一句打算做什么，日终比对实际进展。"],
+      ["隐", "无账号", "没有服务器与统计 SDK，记录只存在设备上。"]
+    ],
+    duel: {
+      title: "从留一段录音，到写出一段文字",
+      lead: "Hearth 把录音、转写、健康信号和文字输出放在同一条时间线上，记录不再只是回放。",
+      normalTitle: "翻找录音",
+      normalValue: "难还原",
+      normalText: "录了很多片段，却记不清当时说了什么、身体状态如何。",
+      smartTitle: "时间线整理",
+      smartValue: "可读日记",
+      smartText: "点任意时刻回放，并把一天写成第一人称文字。"
+    },
+    chapters: ["今日日记", "那一刻", "说做对照", "身体周记", "声音明信片", "年度回顾", "离线检索", "健康时间线"],
+    workflow: [
+      ["抬手录", "在 Apple Watch 上开始录音，打点标记关键时刻。"],
+      ["本机转", "回到 iPhone 后本机转写，保留完整时间轴。"],
+      ["对信号", "把心率、HRV、睡眠与步数按时间求交。"],
+      ["写成文", "生成今日日记、那一刻回放或身体周记。"]
+    ]
   }
 ];
 
@@ -811,6 +927,22 @@ const SEO_META = {
       ["EngTop 的提分雷达是什么？", "提分雷达按规则强度和你的失分情况推荐先打哪一关，而不是按题号顺序刷题。"],
       ["EngTop 收费吗？", "主线前三关免费，完整版 ¥22 一次性买断，无订阅无续费。"]
     ]
+  },
+  speedtalk: {
+    description: "SpeedTalk 是一款成人英语口语 App，用每天 5 句、跟读评分、AI 点评与对练、间隔复习，把地道表达练成肌肉记忆。",
+    faq: [
+      ["SpeedTalk 适合谁？", "适合能读英文但不敢开口的成人，以及准备出国生活、工作或 IELTS / TOEFL 口语的学习者。"],
+      ["SpeedTalk 的录音会上传吗？", "不会。录音只在本机处理，评分后立即删除；发给 AI 的只有文本。"],
+      ["SpeedTalk 怎么收费？", "生活场景可免费使用，完整版 ¥22 一次性买断，非订阅、无续费。"]
+    ]
+  },
+  hearth: {
+    description: "Hearth 留声机是一款 Apple Watch 生活记录工具，抬手录音、本机转写，并结合健康数据把说过的话写成可读文字。",
+    faq: [
+      ["Hearth 需要 Apple Watch 吗？", "录音与打点依赖 Apple Watch，iPhone 负责同步、转写和整理。"],
+      ["Hearth 会把录音上传吗？", "不会。录音、转写文本和日记都只存在设备上；不配置 AI 密钥也能使用全部离线功能。"],
+      ["Hearth 怎么收费？", "美区 App Store 为 $6.99 付费下载，无内购、无订阅。"]
+    ]
   }
 };
 
@@ -832,6 +964,8 @@ function appStoreUrl(app) {
 }
 
 const NON_CN_STORE_NOTE = "暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。";
+const UPDATE_NOTE = "全产品线已适配 iPhone Duo 折叠屏，本次更新新增 100 道富有挑战的练习题。";
+const UPDATE_BADGES = ["iPhone Duo 折叠屏", "新增 100 道挑战题"];
 
 function storeNoteHtml(app) {
   return app.nonCnStore
@@ -859,9 +993,9 @@ function renderJsonLd(app) {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": app.name,
-    "applicationCategory": "EducationalApplication",
+    "applicationCategory": app.applicationCategory || "EducationalApplication",
     "operatingSystem": "iOS",
-    "description": seo.description,
+    "description": `${seo.description} ${UPDATE_NOTE}`,
     "url": `${SITE_BASE}/${app.id}.html`,
     "author": { "@type": "Organization", "name": "King Top" }
   };
@@ -873,7 +1007,7 @@ function renderJsonLd(app) {
   const faqPage = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": seo.faq.map(([question, answer]) => ({
+    "mainEntity": [...seo.faq, ["本次更新了什么？", UPDATE_NOTE]].map(([question, answer]) => ({
       "@type": "Question",
       "name": question,
       "acceptedAnswer": { "@type": "Answer", "text": answer }
@@ -891,7 +1025,7 @@ ${JSON.stringify(faqPage, null, 2)}
 function renderStoreButton(app, classes = "button primary") {
   const url = appStoreUrl(app);
   if (url) {
-    return `<a class="${classes}" href="${url}" target="_blank" rel="noopener">免费下载</a>`;
+    return `<a class="${classes}" href="${url}" target="_blank" rel="noopener">${escapeHtml(app.storeButtonLabel || "免费下载")}</a>`;
   }
 
   return `<a class="${classes}" href="mailto:botonwa83@gmail.com?subject=${encodeURIComponent(app.name)}%20上架提醒">获取上架提醒</a>`;
@@ -924,7 +1058,7 @@ function renderSubjectPage(app) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="${escapeAttr(`${app.name}：${app.description}`)}">
+  <meta name="description" content="${escapeAttr(`${app.name}：${app.description} ${UPDATE_NOTE}`)}">
   <meta name="theme-color" content="${app.theme.brand}">
   <meta property="og:title" content="${escapeAttr(`${app.name} · ${app.title}`)}">
   <meta property="og:description" content="${escapeAttr(app.description)}">
@@ -963,10 +1097,11 @@ function renderSubjectPage(app) {
           <p class="hero-lead">${escapeHtml(app.heroLead)}</p>
           <div class="hero-actions">
             ${renderStoreButton(app)}
-            <a class="button secondary" href="#method">查看训练方法</a>
+            <a class="button secondary" href="#method">${escapeHtml(app.methodLabel || "查看训练方法")}</a>
           </div>
-          ${storeNoteHtml(app)}<div class="badge-row" aria-label="核心卖点">
-            ${app.badges.map((badge) => `<span class="badge">${escapeHtml(badge)}</span>`).join("")}
+          ${storeNoteHtml(app)}<p class="update-note">${escapeHtml(UPDATE_NOTE)}</p>
+          <div class="badge-row" aria-label="核心卖点">
+            ${[...app.badges, ...UPDATE_BADGES].map((badge) => `<span class="badge">${escapeHtml(badge)}</span>`).join("")}
           </div>
         </div>
 
@@ -1090,7 +1225,7 @@ function renderSubjectPage(app) {
       <div class="wrap">
         <div class="cta-band">
           <div>
-            <h2>${app.appId ? "打开 App Store，开始训练" : app.review ? "即将上线" : "产品上架准备中"}</h2>
+            <h2>${app.appId ? (app.ctaTitle || "打开 App Store，开始训练") : app.review ? "即将上线" : "产品上架准备中"}</h2>
             <p>${app.appId ? (app.nonCnStore ? `${app.name} ${NON_CN_STORE_NOTE}` : `${app.name} 已配置中国区 App Store 下载入口。`) : app.review ? `${app.name} 已提交 App Store 审核，公开下载页放出后立即更新。` : `${app.name} 已纳入 King Top 教育产品矩阵，上架后会补充公开下载入口。`}</p>
           </div>
           ${renderStoreButton(app, "button secondary")}

@@ -2,6 +2,7 @@
 
 > King Top 是一个独立开发者产品线，专注于初高中英语与九大学科的教育 App 矩阵，
 > 以及独立的健康趋势工具 KingFit。教育产品分 Apex 系列与 Top 系列，另有英语口语与录音整理工具；部分产品仅在非大陆区 App Store 上架。
+> 全产品线已适配 iPhone Duo 折叠屏，本次更新新增 100 道富有挑战的练习题。
 
 联系方式：botonwa83@gmail.com
 
@@ -17,7 +18,7 @@
 - [HistApex](https://botonwa83-byte.github.io/histapex.html): 初高中历史，时间博物馆、史料题、规律迁移
 - [GeogApex](https://botonwa83-byte.github.io/geogapex.html): 初高中地理，图表判读、区位矩阵、综合题模板
 - [EngApex](https://botonwa83-byte.github.io/engapex.html): 初高中英语，句法解码、完形线索、阅读题型
-- [极速英语 SpeedTalk](https://apps.apple.com/us/app/id6835702180): 英语口语跟读训练，8 大场景、发音评分、AI 对练，已上线 App Store（非大陆区）
+- [极速英语 SpeedTalk](https://botonwa83-byte.github.io/speedtalk.html): 每天 5 句、3 分钟的成人英语口语训练，8 大场景、跟读评分、AI 对练与本机录音，已上线 App Store（非大陆区）
 
 ## Top 系列（语数外）
 
@@ -27,7 +28,7 @@
 
 ## 工具产品
 
-- [Hearth 留声机](https://apps.apple.com/us/app/id6824407344): Apple Watch 录音、本机转写与整理，结合健康数据生成时间线日记，已上线 App Store（非大陆区）
+- [Hearth 留声机](https://botonwa83-byte.github.io/hearth.html): Apple Watch 抬手录音、本机转写与离线检索，结合健康数据把说过的话写成时间线日记，已上线 App Store（非大陆区）
 
 ## 健康产品
 

@@ -2,10 +2,12 @@
 
 这是一个可直接发布到 GitHub Pages 的静态个人网站，用于展示多条独立产品线：
 
+全产品线已适配 iPhone Duo 折叠屏，本次更新新增 100 道富有挑战的练习题。
+
 - App 产品矩阵（教育 / 工具）：首页 `index.html`
 - 健康 App 产品线：`kingfit.html`
 - AI Music / 石头叔叔作品线：音乐页 `ai-music.html`
-- 各学科广告落地页：`wordpulse.html`、`mathapex.html`、`physapex.html` 等独立页面
+- 各产品广告落地页：`wordpulse.html`、`mathapex.html`、`physapex.html`、`speedtalk.html`、`hearth.html` 等独立页面
 - 推广方案动画页：`promotion.html`
 
 教育 App 包括：
@@ -53,6 +55,11 @@ polapex.html
 histapex.html
 geogapex.html
 engapex.html
+chintop.html
+mathtop.html
+engtop.html
+speedtalk.html
+hearth.html
 ```
 
 共享样式放在：

@@ -26,8 +26,8 @@ const APPS = [
   { id: "chintop", name: "ChinTop", subtitle: "小初语文 · 五大专题", appId: "6815168238", tagline: "语文不是凭感觉：每个专题都有解题模型和错因定位。", description: "现代文阅读、文言文解码、古诗词鉴赏、考场作文升格、综合性学习五大专题，配逐题解析、错因复盘、能力地图与方法工具箱。", chips: ["五大专题", "307 道题库", "能力地图"], icon: "assets/chintop.png", tile: "tile-chintop" },
   { id: "mathtop", name: "MathTop", subtitle: "小初数学 · 知识点题组", appId: "6815153534", storePath: "id6815153534", storeRegion: "us", nonCnStore: true, bundleId: "com.mathtop.app", tagline: "88 个知识点各 10 道固定题组，答完就出解析。", description: "每个知识点从基础到变式再到应用，错题自动进「错题变身器」重做；配能力地图、三批仿真题与竞赛压轴等进阶模块。", chips: ["88 个知识点", "错题变身器", "能力地图"], icon: "assets/mathtop.png", tile: "tile-mathtop" },
   { id: "engtop", name: "EngTop", subtitle: "初高中英语 · 主线七关", appId: "6815115946", tagline: "提分雷达告诉你先打哪一关，错因诊断告诉你分丢在哪。", description: "主线七关覆盖语法填空、完形、七选五、阅读、应用文、读后续写与听力，配提分雷达、错因诊断、估分器与两个写作工坊。", chips: ["主线七关", "提分雷达", "写作工坊"], icon: "assets/engtop.png", tile: "tile-engtop" },
-  { id: "speedtalk", name: "极速英语", subtitle: "SpeedTalk · 英语口语跟读", appId: "6835702180", storePath: "id6835702180", storeRegion: "us", nonCnStore: true, landing: false, tagline: "每天 5 句，把“敢开口”练成肌肉记忆。", description: "8 大场景 4000+ 句地道表达，跟读评分、AI 点评与对练、间隔复习和速览模式一起工作；录音只在本机处理。", chips: ["8 大场景", "4000+ 句", "跟读评分"], icon: "assets/speedtalk.jpg", tile: "tile-speedtalk" },
-  { id: "hearth", name: "Hearth 留声机", subtitle: "Apple Watch 录音整理", appId: "6824407344", storePath: "id6824407344", storeRegion: "us", nonCnStore: true, landing: false, tagline: "把说过的话，写成拿得出手的文字。", description: "手表端持续录音与打点，回到 iPhone 本机转写；结合心率、HRV、睡眠与步数形成时间线，生成今日日记、那一刻回放和身体周记。", chips: ["Apple Watch", "本机转写", "时间线日记"], icon: "assets/hearth.jpg", tile: "tile-hearth" }
+  { id: "speedtalk", name: "极速英语", subtitle: "SpeedTalk · 英语口语跟读", appId: "6835702180", storePath: "id6835702180", storeRegion: "us", nonCnStore: true, tagline: "每天 5 句，把“敢开口”练成肌肉记忆。", description: "8 大场景 4000+ 句地道表达，跟读评分、AI 点评与对练、间隔复习和速览模式一起工作；录音只在本机处理。", chips: ["8 大场景", "4000+ 句", "跟读评分"], icon: "assets/speedtalk.jpg", tile: "tile-speedtalk" },
+  { id: "hearth", name: "Hearth 留声机", subtitle: "Apple Watch 录音整理", appId: "6824407344", storePath: "id6824407344", storeRegion: "us", nonCnStore: true, tagline: "把说过的话，写成拿得出手的文字。", description: "手表端持续录音与打点，回到 iPhone 本机转写；结合心率、HRV、睡眠与步数形成时间线，生成今日日记、那一刻回放和身体周记。", chips: ["Apple Watch", "本机转写", "时间线日记"], icon: "assets/hearth.jpg", tile: "tile-hearth" }
 ];
 
 function escapeHtml(value) {
@@ -185,6 +185,8 @@ function appStoreUrl(appId, country = "cn", storePath = appId) {
 }
 
 const NON_CN_STORE_NOTE = "暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。";
+const UPDATE_NOTE = "全产品线已适配 iPhone Duo 折叠屏，本次更新新增 100 道富有挑战的练习题。";
+const UPDATE_BADGES = ["iPhone Duo 折叠屏", "新增 100 道挑战题"];
 
 function storeNoteHtml(app) {
   return app.nonCnStore ? `<p class="store-note">${escapeHtml(app.name)} ${NON_CN_STORE_NOTE}</p>\n  ` : "";
@@ -213,7 +215,7 @@ function renderProductCard(app) {
     default: statusClass = "plan"; statusText = "上架准备";
   }
 
-  const chips = app.chips.map((chip) => `<span class="chip">${escapeHtml(chip)}</span>`).join("");
+  const chips = [...app.chips, ...UPDATE_BADGES].map((chip) => `<span class="chip">${escapeHtml(chip)}</span>`).join("");
   const storeUrl = appStoreUrl(app.appId, app.storeRegion || app.country, app.storePath || app.appId);
   const landingLink = app.landing === false
     ? `<a class="chip chip-link" href="${storeUrl}" target="_blank" rel="noopener">前往下载</a>`
@@ -238,7 +240,7 @@ function renderProductCard(app) {
     <span class="status ${statusClass}">${statusText}</span>
   </div>
   <p class="tagline">${escapeHtml(app.tagline)}</p>
-  <p>${escapeHtml(app.description)}</p>
+  <p>${escapeHtml(app.description)} ${escapeHtml(UPDATE_NOTE)}</p>
   ${storeNote}<div class="chips">${chips}${landingLink}</div>
 </article>`;
   }
@@ -260,7 +262,7 @@ function renderProductCard(app) {
     <span class="status ${statusClass}">${statusText}</span>
   </div>
   <p class="tagline">${escapeHtml(app.tagline)}</p>
-  <p>${escapeHtml(app.description)}</p>
+  <p>${escapeHtml(app.description)} ${escapeHtml(UPDATE_NOTE)}</p>
   ${storeNote}<div class="chips">${chips}${landingLink}</div>
 </article>`;
 }
