@@ -19,15 +19,15 @@ const APPS = [
   { id: "chemapex", name: "ChemApex", subtitle: "初高中化学", appId: "6780327495", tagline: "看见反应背后的守恒棋局。", description: "从元素星图、方程式剧本库到化学神探，把推断题、守恒题和实验题拆成可复用的识局方法。", chips: ["元素星图", "守恒战例", "方程式库"], icon: "assets/chemapex.png", tile: "tile-chem" },
   { id: "bioapex", name: "BioApex", subtitle: "初高中生物", appId: "6780727579", tagline: "把背不完的生物变成逐个掌握的系统。", description: "过程剧场、考点图谱、遗传神探、稳态回路和易混辨析，帮助学生看见生命系统如何运转。", chips: ["过程剧场", "遗传神探", "解题武器"], icon: "assets/bioapex.png", tile: "tile-bio" },
   { id: "chinapex", name: "ChinApex", subtitle: "初高中语文", appId: "6781556016", tagline: "让语文从玄学变成可操作的采分点训练。", description: "原文定位、文言解码、默写星图、作文工坊和阅卷人之眼，让学生知道每一分到底从哪里来。", chips: ["采分点", "作文工坊", "文言解码"], icon: "assets/chinapex.png", tile: "tile-chin" },
-  { id: "polapex", name: "PolApex", subtitle: "初高中道法 / 思想政治", appId: "6783150236", storeRegion: "us", nonCnStore: true, tagline: "把政治从背了就忘，变成可检索、可迁移、可输出。", description: "围绕高权重记忆、主体职责、材料切片、答案工厂和选择题排雷。", chips: ["材料切片", "答案工厂", "主体定位"], icon: "assets/polapex.png", tile: "tile-pol" },
+  { id: "polapex", name: "PolApex", subtitle: "初高中道法 / 思想政治", appId: "6783150236", storeRegion: "cn", tagline: "把政治从背了就忘，变成可检索、可迁移、可输出。", description: "围绕高权重记忆、主体职责、材料切片、答案工厂和选择题排雷。", chips: ["材料切片", "答案工厂", "主体定位"], icon: "assets/polapex.png", tile: "tile-pol" },
   { id: "histapex", name: "HistApex", subtitle: "初高中历史", appId: "6783254820", tagline: "把时间线、制度线和材料题写法连成历史高分系统。", description: "用时间博物馆、史料相遇、历史规律、专题突破和答案模板，把背事件推进到解释变化与因果。", chips: ["时间博物馆", "史料题", "规律迁移"], icon: "assets/histapex.png", tile: "tile-hist" },
   { id: "geogapex", name: "GeogApex", subtitle: "初高中地理", appId: "6783594491", tagline: "把读图、定位、拆因果和综合题表达练成稳定流程。", description: "围绕空间定位、图表判读、自然过程、人文区位、区域发展和答案工厂，补齐选择题与综合题两条线。", chips: ["图表判读", "区位矩阵", "综合题模板"], icon: "assets/geogapex.png", tile: "tile-geog" },
   { id: "engapex", name: "EngApex", subtitle: "初高中英语", appId: "6784478791", tagline: "把语法填空、完形填空、阅读理解练成系统能力。", description: "围绕句法解码、完形线索、阅读题型和写作框架，让英语从语感变成可操作的解题流程。", chips: ["句法解码", "完形线索", "阅读题型"], icon: "assets/engapex.png", tile: "tile-eng" },
   { id: "chintop", name: "ChinTop", subtitle: "小初语文 · 五大专题", appId: "6815168238", tagline: "语文不是凭感觉：每个专题都有解题模型和错因定位。", description: "现代文阅读、文言文解码、古诗词鉴赏、考场作文升格、综合性学习五大专题，配逐题解析、错因复盘、能力地图与方法工具箱。", chips: ["五大专题", "307 道题库", "能力地图"], icon: "assets/chintop.png", tile: "tile-chintop" },
-  { id: "mathtop", name: "MathTop", subtitle: "小初数学 · 知识点题组", appId: "6815153534", storePath: "id6815153534", storeRegion: "us", nonCnStore: true, bundleId: "com.mathtop.app", tagline: "88 个知识点各 10 道固定题组，答完就出解析。", description: "每个知识点从基础到变式再到应用，错题自动进「错题变身器」重做；配能力地图、三批仿真题与竞赛压轴等进阶模块。", chips: ["88 个知识点", "错题变身器", "能力地图"], icon: "assets/mathtop.png", tile: "tile-mathtop" },
+  { id: "mathtop", name: "MathTop", subtitle: "小初数学 · 知识点题组", appId: "6815153534", storePath: "id6815153534", storeRegion: "cn", bundleId: "com.mathtop.app", tagline: "88 个知识点各 10 道固定题组，答完就出解析。", description: "每个知识点从基础到变式再到应用，错题自动进「错题变身器」重做；配能力地图、三批仿真题与竞赛压轴等进阶模块。", chips: ["88 个知识点", "错题变身器", "能力地图"], icon: "assets/mathtop.png", tile: "tile-mathtop" },
   { id: "engtop", name: "EngTop", subtitle: "初高中英语 · 主线七关", appId: "6815115946", tagline: "提分雷达告诉你先打哪一关，错因诊断告诉你分丢在哪。", description: "主线七关覆盖语法填空、完形、七选五、阅读、应用文、读后续写与听力，配提分雷达、错因诊断、估分器与两个写作工坊。", chips: ["主线七关", "提分雷达", "写作工坊"], icon: "assets/engtop.png", tile: "tile-engtop" },
-  { id: "speedtalk", name: "极速英语", subtitle: "SpeedTalk · 英语口语跟读", appId: "6835702180", storePath: "id6835702180", storeRegion: "us", nonCnStore: true, tagline: "每天 5 句，把“敢开口”练成肌肉记忆。", description: "8 大场景 4000+ 句地道表达，跟读评分、AI 点评与对练、间隔复习和速览模式一起工作；录音只在本机处理。", chips: ["8 大场景", "4000+ 句", "跟读评分"], icon: "assets/speedtalk.jpg", tile: "tile-speedtalk" },
-  { id: "hearth", name: "Hearth 留声机", subtitle: "Apple Watch 录音整理", appId: "6824407344", storePath: "id6824407344", storeRegion: "us", nonCnStore: true, tagline: "把说过的话，写成拿得出手的文字。", description: "手表端持续录音与打点，回到 iPhone 本机转写；结合心率、HRV、睡眠与步数形成时间线，生成今日日记、那一刻回放和身体周记。", chips: ["Apple Watch", "本机转写", "时间线日记"], icon: "assets/hearth.jpg", tile: "tile-hearth" }
+  { id: "speedtalk", name: "极速英语", subtitle: "SpeedTalk · 英语口语跟读", appId: "6835702180", storePath: "id6835702180", storeRegion: "cn", tagline: "每天 5 句，把“敢开口”练成肌肉记忆。", description: "8 大场景 4000+ 句地道表达，跟读评分、AI 点评与对练、间隔复习和速览模式一起工作；录音只在本机处理。", chips: ["8 大场景", "4000+ 句", "跟读评分"], icon: "assets/speedtalk.jpg", tile: "tile-speedtalk" },
+  { id: "hearth", name: "Hearth 留声机", subtitle: "Apple Watch 录音整理", appId: "6824407344", storePath: "id6824407344", storeRegion: "cn", tagline: "把说过的话，写成拿得出手的文字。", description: "手表端持续录音与打点，回到 iPhone 本机转写；结合心率、HRV、睡眠与步数形成时间线，生成今日日记、那一刻回放和身体周记。", chips: ["Apple Watch", "本机转写", "时间线日记"], icon: "assets/hearth.jpg", tile: "tile-hearth" }
 ];
 
 function escapeHtml(value) {
@@ -216,7 +216,7 @@ function renderProductCard(app) {
   }
 
   const chips = [...app.chips, ...UPDATE_BADGES].map((chip) => `<span class="chip">${escapeHtml(chip)}</span>`).join("");
-  const storeUrl = appStoreUrl(app.appId, app.storeRegion || app.country, app.storePath || app.appId);
+  const storeUrl = appStoreUrl(app.appId, app.storeRegion || "cn", app.storePath || app.appId);
   const landingLink = app.landing === false
     ? `<a class="chip chip-link" href="${storeUrl}" target="_blank" rel="noopener">前往下载</a>`
     : `<a class="chip chip-link" href="${landingUrl(app)}">查看广告页</a>`;
@@ -246,7 +246,7 @@ function renderProductCard(app) {
   }
 
   const wrappedIconHtml = isLive
-    ? `<a class="store-icon-link" href="${appStoreUrl(app.appId, app.storeRegion || app.country, app.storePath || app.appId)}" target="_blank" rel="noopener" aria-label="前往 App Store 下载 ${title}">${iconHtml}</a>`
+    ? `<a class="store-icon-link" href="${appStoreUrl(app.appId, app.storeRegion || "cn", app.storePath || app.appId)}" target="_blank" rel="noopener" aria-label="前往 App Store 下载 ${title}">${iconHtml}</a>`
     : iconHtml;
 
   return `
@@ -283,7 +283,7 @@ function renderAppCloud(apps) {
     }
 
     const link = isLive
-      ? `href="${appStoreUrl(app.appId, app.storeRegion || app.country, app.storePath || app.appId)}" target="_blank" rel="noopener" aria-label="前往 App Store 下载 ${title}"`
+      ? `href="${appStoreUrl(app.appId, app.storeRegion || "cn", app.storePath || app.appId)}" target="_blank" rel="noopener" aria-label="前往 App Store 下载 ${title}"`
       : "";
     const tag = isLive ? "a" : "div";
 
@@ -304,8 +304,9 @@ function renderMetrics(apps) {
 
   let pendingText;
   if (pendingCount === 0) {
-    pendingText = apps.some((app) => app.nonCnStore)
-      ? "全部产品均已上线 App Store，部分需非大陆区 Apple ID"
+    const nonCnNames = joinNames(apps.filter((app) => app.nonCnStore));
+    pendingText = nonCnNames
+      ? `全部产品均已上线 App Store，仅 ${nonCnNames} 需非大陆区 Apple ID`
       : "全部产品均已上线 App Store";
   } else if (reviewCount > 0 && planCount > 0) {
     pendingText = `${reviewCount} 个审核中、${planCount} 个上架准备中`;

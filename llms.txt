@@ -1,7 +1,7 @@
 # King Top App 产品线
 
 > King Top 是一个独立开发者产品线，专注于初高中英语与九大学科的教育 App 矩阵，
-> 以及独立的健康趋势工具 KingFit。教育产品分 Apex 系列与 Top 系列，另有英语口语与录音整理工具；部分产品仅在非大陆区 App Store 上架。
+> 以及独立的健康趋势工具 KingFit。教育产品分 Apex 系列与 Top 系列，另有英语口语与录音整理工具；其中 PhysApex 仅在非大陆区 App Store 上架。
 > 全产品线已适配 iPhone Duo 折叠屏，本次更新新增 100 道富有挑战的练习题。
 
 联系方式：botonwa83@gmail.com
@@ -10,7 +10,7 @@
 
 - [WordPulse](https://botonwa83-byte.github.io/wordpulse.html): 初高中英语词汇，围绕词根词缀、词源故事、纯离线学习
 - [MathApex](https://botonwa83-byte.github.io/mathapex.html): 初高中数学，常规解法与降维秒杀双解对照，覆盖压轴题
-- [PhysApex](https://botonwa83-byte.github.io/physapex.html): 初高中物理，互动模拟沙盘、考点地图、错因诊断
+- [PhysApex](https://botonwa83-byte.github.io/physapex.html): 初高中物理，互动模拟沙盘、考点地图、错因诊断，已上线 App Store（非大陆区）
 - [ChemApex](https://botonwa83-byte.github.io/chemapex.html): 初高中化学，元素星图、方程式剧本库、守恒战例
 - [BioApex](https://botonwa83-byte.github.io/bioapex.html): 初高中生物，过程剧场、考点图谱、遗传神探
 - [ChinApex](https://botonwa83-byte.github.io/chinapex.html): 初高中语文，采分点训练、文言解码、作文工坊
@@ -18,17 +18,17 @@
 - [HistApex](https://botonwa83-byte.github.io/histapex.html): 初高中历史，时间博物馆、史料题、规律迁移
 - [GeogApex](https://botonwa83-byte.github.io/geogapex.html): 初高中地理，图表判读、区位矩阵、综合题模板
 - [EngApex](https://botonwa83-byte.github.io/engapex.html): 初高中英语，句法解码、完形线索、阅读题型
-- [极速英语 SpeedTalk](https://botonwa83-byte.github.io/speedtalk.html): 每天 5 句、3 分钟的成人英语口语训练，8 大场景、跟读评分、AI 对练与本机录音，已上线 App Store（非大陆区）
+- [极速英语 SpeedTalk](https://botonwa83-byte.github.io/speedtalk.html): 每天 5 句、3 分钟的成人英语口语训练，8 大场景、跟读评分、AI 对练与本机录音，已上线 App Store
 
 ## Top 系列（语数外）
 
 - [ChinTop](https://botonwa83-byte.github.io/chintop.html): 小初语文，现代文、文言、诗词、作文、综合五大专题，逐题解析 + 错因定位 + 能力地图，已上线 App Store
-- [MathTop](https://botonwa83-byte.github.io/mathtop.html): 小初数学，88 个知识点各 10 道固定题组、错题变身器、能力地图，已上线 App Store（非大陆区）
+- [MathTop](https://botonwa83-byte.github.io/mathtop.html): 小初数学，88 个知识点各 10 道固定题组、错题变身器、能力地图，已上线 App Store
 - [EngTop](https://botonwa83-byte.github.io/engtop.html): 初高中英语，主线七关、提分雷达、错因诊断、两个写作工坊，已上线 App Store
 
 ## 工具产品
 
-- [Hearth 留声机](https://botonwa83-byte.github.io/hearth.html): Apple Watch 抬手录音、本机转写与离线检索，结合健康数据把说过的话写成时间线日记，已上线 App Store（非大陆区）
+- [Hearth 留声机](https://botonwa83-byte.github.io/hearth.html): Apple Watch 抬手录音、本机转写与离线检索，结合健康数据把说过的话写成时间线日记，已上线 App Store
 
 ## 健康产品
 
@@ -40,4 +40,4 @@
 - [推广方案](https://botonwa83-byte.github.io/promotion.html)
 - [AI Music 作品线](https://botonwa83-byte.github.io/ai-music.html)
 
-注：PhysApex、MathTop、PolApex、极速英语 SpeedTalk、Hearth 留声机暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。
+注：PhysApex 暂未在大陆区 App Store 上架，请使用非大陆区 Apple ID 登录 App Store 后下载。

@@ -331,8 +331,6 @@ const APPS = [
     name: "PolApex",
     subtitle: "初高中道法 / 思想政治",
     appId: "6783150236",
-    storeRegion: "us",
-    nonCnStore: true,
     icon: "assets/polapex.png",
     theme: { brand: "#be123c", brandDark: "#881337", brandRgb: "190, 18, 60", accent: "#f97316", accentRgb: "249, 115, 22", warm: "#22c55e", warmRgb: "34, 197, 94" },
     title: "把政治从背了就忘，变成可检索、可迁移、可输出。",
@@ -344,7 +342,7 @@ const APPS = [
       ["5 类", "国家、社会、公民、企业、青年等主体角度"],
       ["1 套", "材料切片到答案输出的结构化流程"],
       ["高频", "核心概念、时政表达和易混选项集中复盘"],
-      ["非大陆区", "请使用非大陆区 Apple ID 下载"]
+      ["已上线", "大陆区 App Store 可下载"]
     ],
     preview: {
       label: "答案工厂",
@@ -599,8 +597,6 @@ const APPS = [
     subtitle: "小初数学 · 知识点题组",
     appId: "6815153534",
     storePath: "id6815153534",
-    storeRegion: "us",
-    nonCnStore: true,
     bundleId: "com.mathtop.app",
     icon: "assets/mathtop.png",
     theme: { brand: "#ea580c", brandDark: "#7c2d12", brandRgb: "234, 88, 12", accent: "#0ea5e9", accentRgb: "14, 165, 233", warm: "#f59e0b", warmRgb: "245, 158, 11" },
@@ -709,8 +705,6 @@ const APPS = [
     subtitle: "SpeedTalk · 英语口语跟读",
     appId: "6835702180",
     storePath: "id6835702180",
-    storeRegion: "us",
-    nonCnStore: true,
     icon: "assets/speedtalk.jpg",
     theme: { brand: "#0284c7", brandDark: "#0c4a6e", brandRgb: "2, 132, 199", accent: "#22c55e", accentRgb: "34, 197, 94", warm: "#f59e0b", warmRgb: "245, 158, 11" },
     title: "每天 5 句，把“敢开口”练成肌肉记忆。",
@@ -765,8 +759,6 @@ const APPS = [
     subtitle: "Apple Watch 录音整理",
     appId: "6824407344",
     storePath: "id6824407344",
-    storeRegion: "us",
-    nonCnStore: true,
     applicationCategory: "UtilitiesApplication",
     storeButtonLabel: "购买下载",
     ctaTitle: "打开 App Store，开始整理",
@@ -941,7 +933,7 @@ const SEO_META = {
     faq: [
       ["Hearth 需要 Apple Watch 吗？", "录音与打点依赖 Apple Watch，iPhone 负责同步、转写和整理。"],
       ["Hearth 会把录音上传吗？", "不会。录音、转写文本和日记都只存在设备上；不配置 AI 密钥也能使用全部离线功能。"],
-      ["Hearth 怎么收费？", "美区 App Store 为 $6.99 付费下载，无内购、无订阅。"]
+      ["Hearth 怎么收费？", "App Store 付费下载，无内购、无订阅，具体价格以商店页面显示为准。"]
     ]
   }
 };

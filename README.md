@@ -34,7 +34,7 @@
 
 ## 学科广告页
 
-每个教育产品都有一个独立广告页，页面结构参考 PhysApex 的 Convertly 落地页：首屏卖点、产品预览、数据概览、方法卡片、双解 / 双路径对照、章节覆盖、训练流程、下载 CTA（PhysApex、MathTop、PolApex、极速英语 SpeedTalk、Hearth 留声机含非大陆区 Apple ID 提示）。
+每个教育产品都有一个独立广告页，页面结构参考 PhysApex 的 Convertly 落地页：首屏卖点、产品预览、数据概览、方法卡片、双解 / 双路径对照、章节覆盖、训练流程、下载 CTA（PhysApex 含非大陆区 Apple ID 提示）。
 
 广告页由统一脚本生成：
 
